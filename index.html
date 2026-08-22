@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Grados de Mel · Selección Especial</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍕</text></svg>">
+</head>
+<body>
+
+<style>
+:root {
+  --paper:#F1EDE2; --crema:#F7F4EB; --ink:#241A12; --ink-suave:#4A3E30;
+  --verde:#4E6B26; --verde-osc:#3E5620; --oro:#8A6C2B; --oro-claro:#C9A24B;
+  --linea:#CFC8B6;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background:var(--paper); color:var(--ink);
+  font-family:"Avenir Next","Montserrat","Futura",-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap { max-width:520px; margin:0 auto; }
+
+/* PORTADA */
+.hero {
+  text-align:center; padding:64px 28px 52px; position:relative; background:var(--paper);
+}
+.hero::after {
+  content:''; position:absolute; inset:14px; border:1px solid var(--oro-claro);
+  pointer-events:none;
+}
+.hero .cap { font-size:26px; }
+.hero .rest { font-size:12px; letter-spacing:.42em; text-transform:uppercase; color:var(--oro); font-weight:600; margin-top:12px; }
+.hero h1 {
+  font-size:38px; line-height:1.12; font-weight:300; letter-spacing:.13em;
+  text-transform:uppercase; margin:16px 0 6px; text-wrap:balance; color:var(--ink);
+}
+.hero h1 strong { font-weight:700; display:block; color:var(--verde-osc); }
+.hero .sub { font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink-suave); margin-top:14px; }
+.hero .hr { width:56px; height:1px; background:var(--oro-claro); margin:22px auto 0; }
+
+/* ENCABEZADOS DE SECCIÓN */
+.section-head { text-align:center; padding:46px 24px 6px; }
+.section-head .eyebrow { font-size:11px; letter-spacing:.38em; text-transform:uppercase; color:var(--oro); font-weight:600; }
+.section-head h2 {
+  font-size:29px; font-weight:300; letter-spacing:.16em; text-transform:uppercase; margin-top:10px; text-wrap:balance; color:var(--ink);
+}
+.section-head h2 strong { font-weight:700; color:var(--verde-osc); }
+.section-head .hr { width:44px; height:1px; background:var(--oro-claro); margin:18px auto 0; }
+
+/* TARJETAS */
+.card {
+  margin:26px 20px 0; background:var(--crema); overflow:hidden;
+  border:1px solid var(--linea);
+}
+.photo img { width:100%; display:block; }
+.body { padding:22px 22px 26px; }
+.body h3 {
+  font-size:21px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+  color:var(--verde); line-height:1.25; text-wrap:balance;
+}
+.body p { font-size:14.5px; line-height:1.62; margin-top:12px; color:var(--ink); }
+.note { font-size:13px !important; font-style:italic; color:var(--verde-osc) !important; }
+.badges { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+.badge {
+  font-size:10.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase;
+  padding:5px 11px; border-radius:2px;
+}
+.b-gold { background:var(--oro-claro); color:#241A0A; }
+.b-new { background:var(--verde); color:#FFFFFF; }
+.b-veg { background:transparent; color:var(--verde); box-shadow:inset 0 0 0 1px var(--verde); }
+.b-colab { background:var(--ink); color:var(--crema); }
+
+/* BEBIDAS */
+.bebidas { padding:8px 24px 26px; }
+.beb-group { display:flex; gap:18px; padding:24px 0; border-bottom:1px solid var(--linea); }
+.beb-group:last-child { border-bottom:none; }
+.beb-label {
+  writing-mode:vertical-rl; transform:rotate(180deg);
+  font-size:12px; font-weight:700; letter-spacing:.3em; text-transform:uppercase;
+  color:var(--ink); line-height:1;
+  display:flex; align-items:center; min-height:52px;
+  border-right:2px solid var(--ink); padding:2px 2px 2px 0;
+}
+.beb-group ul { list-style:none; display:flex; flex-direction:column; gap:9px; justify-content:center; }
+.beb-group li { font-size:15px; letter-spacing:.06em; text-transform:uppercase; font-weight:500; color:var(--ink); }
+
+/* CIERRE */
+footer {
+  text-align:center; padding:40px 24px 56px; background:var(--paper);
+  color:var(--ink-suave); font-size:12px; letter-spacing:.2em; text-transform:uppercase;
+}
+footer .logo { color:var(--oro); font-size:14px; letter-spacing:.36em; font-weight:600; margin-bottom:12px; }
+footer .hr { width:44px; height:1px; background:var(--oro-claro); margin:0 auto 22px; }
+</style>
+<div class="wrap">
+  <header class="hero">
+    <h1>Selección Especial <strong>Grados de Mel</strong></h1>
+    <div class="sub">Selecciona una pizza por pareja<br>y una bebida por persona</div>
+    <div class="hr"></div>
+  </header>
+
+  <div class="section-head">
+    <div class="eyebrow">Especialidad</div>
+    <h2>Pizzas <strong>de Autor</strong></h2>
+    <div class="hr"></div>
+  </div>
+  <article class="card">
+  <div class="photo"><img src="imgs/launione.jpg" alt="Pizza “La Unione”" loading="lazy"></div>
+  <div class="body">
+    <h3>“La Unione”</h3>
+    <div class="badges"><span class="badge b-colab">En colaboración con Office Burger</span></div>
+    <p>Una colaboración única entre Vesuvio y Office Burger. Base pomodoro con mozzarella y provolone fundidos, mermelada de mix de pimentones y pepperoni, nuestro famoso tocino horneado por 12 horas, crocantes bacon bits, Straciatella con Ron de Caldas. Finalizada con mantequilla napolitana en el borde, puerro crocante y perejil fresco.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/sinfonia.jpg" alt="Pizza Sinfonía Disaronno" loading="lazy"></div>
+  <div class="body">
+    <h3>Sinfonía Disaronno</h3>
+    <div class="badges"><span class="badge b-gold">🏆 Ganadora Pizzamaster 2024</span></div>
+    <p>Una sinfonía de sabores mediterráneos en perfecta armonía con el delicioso chorizo Antioqueño. Base pomodoro con mozzarella di búfala, chorizo antioqueño sazonado, acompañado de una crema de queso de pistacho, croutons de queso halloumi y cebolla morada crunchy que ofrecen un contraste cremoso, crujiente y lleno de sabor. Finalizado con una reducción de miel y panela con Amaretto Disaronno que añade un toque dulce y sofisticado, y la frescura de la albahaca y el cebollín chino.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/affezionada.jpg" alt="Pizza Affezionada" loading="lazy"></div>
+  <div class="body">
+    <h3>Affezionada</h3>
+    
+    <p>Para los aficionados de la carne, pero un poco más atrevidos. Base pomodoro con mozzarella di búfala, chorizo español, pancetta ahumada con maple y salsiccia siciliana (bondiola texturizada con hierbas frescas); con un acabado de queso cremoso y el toque dulce del dátil.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/porky.jpg" alt="Pizza Porky Jack’s" loading="lazy"></div>
+  <div class="body">
+    <h3>Porky Jack’s</h3>
+    <div class="badges"><span class="badge b-gold">🏆 Primer Puesto Pizzamaster</span><span class="badge b-new">Nueva pizza</span></div>
+    <p>Un encuentro entre lo cremoso, lo dulce y lo crocante. La mejor expresión de nuestra gastronomía colombiana, una creación única de Vesuvio. Base pomodoro, mozzarella di búfala, chicharrón crocante y especiado en cocción lenta en nuestro horno por 12 horas, cremoso de queso Philadelphia®, puerro caramelizado, miel de whisky Jack Daniel’s Honey® y un acabado fresco de perejil.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/cremosa.jpg" alt="Pizza Cremosa di Portobello" loading="lazy"></div>
+  <div class="body">
+    <h3>Cremosa di Portobello</h3>
+    
+    <p>Una aventura de sabores que recorrerán tu boca, una combinación cremosa, delicada y audaz, con aromas intensos, sabores intrépidos, no la olvidarás después de probarla. Base blanca cremosa, mozzarella di búfala, Portobellos salteados, tomates secos, parmessano rallado, jamón ibérico y con un acabado de perejil fresco.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/hawaiiansailor.jpg" alt="Pizza Hawaiian Sailor" loading="lazy"></div>
+  <div class="body">
+    <h3>Hawaiian Sailor</h3>
+    
+    <p>Inspirada en los sabores del caribe. Base pomodoro, mozzarella di búfala, tocineta crocante caramelizada y piña borracha tatemada (macerada durante 12 horas en Ron Sailor Jerry).</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/roastbeef.jpg" alt="Pizza Roast Beef" loading="lazy"></div>
+  <div class="body">
+    <h3>Roast Beef</h3>
+    
+    <p>La jugosidad del lomo de res al horno y la cremosidad de la mostaza Dijon, trae recuerdos de la comida francesa e inglesa. Base pomodoro, mozzarella di búfala, Roast Beef, cebolla roja encurtida, puerro crocante, espuma de mostaza Dijon y cornichons.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/sweetchili.jpg" alt="Pizza Sweet Chili Pepperoni" loading="lazy"></div>
+  <div class="body">
+    <h3>Sweet Chili Pepperoni</h3>
+    <div class="badges"><span class="badge b-new">Nueva pizza</span></div>
+    <p>Una pizza que te trae una bomba de sabores a tu boca, dulce, cremosa, picante, y con MUCHO pepperoni. Base pomodoro, mozzarella di búfala, doble porción de pepperoni, stracciatella cremosa, puerro caramelizado crocante, albahaca fresca, parmessano rallado y un toque de nuestra miel picante.</p>
+    <p class="note">** Puedes pedir tu pizza con miel con picante bajo o picante medio.</p>
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/gaia.jpg" alt="Pizza Gaia" loading="lazy"></div>
+  <div class="body">
+    <h3>Gaia</h3>
+    
+    <p>Inspirada en la madre tierra, proveedora de maravillosos productos y vegetales, con unos sabores únicos procedentes del mediterráneo. Base pomodoro, mozzarella di búfala, pimentón asado, tomates secos, portobello salteado, con un acabado de queso feta fresco y mix de lechuga.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/costilla.jpg" alt="Pizza Costilla BBQ Jack Daniel’s" loading="lazy"></div>
+  <div class="body">
+    <h3>Costilla BBQ Jack Daniel’s</h3>
+    
+    <p>La jugosidad de las costillas y el sabor característico del BBQ Jack Daniels, una pizza que trae aromas y recuerdos del BBQ americano. Base pomodoro, mozzarella di búfala, costillas St. Louis horneadas a fuego lento por 6 horas y caramelizadas con BBQ Jack Daniels, cebolla encurtida, con un acabado de queso cheddar rallado y perejil fresco.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/tocineta.jpg" alt="Pizza Tocineta Jäger" loading="lazy"></div>
+  <div class="body">
+    <h3>Tocineta Jäger</h3>
+    <div class="badges"><span class="badge b-gold">🏆 Ganadora Pizzamaster 2022</span></div>
+    <p>Este sabor único lo encontrarás solo en Vesuvio. El Jäger, dulce, cítrico y especiado envuelve la tocineta, la potencia con el sabor dulce y ahumado de la salsa barbacoa. Base pomodoro, mozzarella di búfala, tocineta caramelizada en salsa barbacoa Jägermeister, cremosa Stracciatella y perejil.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/ratatouille.jpg" alt="Pizza Ratatouille" loading="lazy"></div>
+  <div class="body">
+    <h3>Ratatouille</h3>
+    <div class="badges"><span class="badge b-veg">Vegetariana</span></div>
+    <p>De la cocina tradicional francesa a las mesas de Vesuvio, una opción vegetariana que despertará pasiones incluso al más carnívoro. Base pomodoro, mozzarella di búfala, cebolla roja, pimentón rojo y berenjena horneada, tomate larga vida fresco y Portobellos salteados, con un acabado de parmessano, albahaca fresca y reducción de balsámico de Módena.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/cinqueterre.jpg" alt="Pizza Cinque Terre" loading="lazy"></div>
+  <div class="body">
+    <h3>Cinque Terre</h3>
+    <div class="badges"><span class="badge b-veg">Vegetariana</span></div>
+    <p>Nuestra versión de la pizza cinco quesos, un juego de texturas y sabores que inundan el paladar. Base pomodoro, con una mezcla de mozzarella di búfala, pecorino y provolone fundidos, con un acabado de espuma de queso azul y una costra crocante de cacio e pepe de parmesano.</p>
+    
+  </div>
+</article>
+
+  <div class="section-head">
+    <div class="eyebrow">Las de siempre</div>
+    <h2>Pizzas <strong>Clásicas</strong></h2>
+    <div class="hr"></div>
+  </div>
+  <article class="card">
+  <div class="photo"><img src="imgs/pepperoni.jpg" alt="Pizza Pepperoni" loading="lazy"></div>
+  <div class="body">
+    <h3>Pepperoni</h3>
+    
+    <p>Clásico infaltable, receta originada en el suelo estadounidense. Es tal vez la versión más famosa del salami curado y madurado en el mundo de la pizza. Base pomodoro, mozzarella di búfala y pepperoni americano.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/hawaiianclasica.jpg" alt="Pizza Hawaiian Clásica" loading="lazy"></div>
+  <div class="body">
+    <h3>Hawaiian Clásica</h3>
+    
+    <p>Otro clásico en Vesuvio. Una pizza con un origen misterioso y muchas versiones; en nuestra pizzería también queremos ofrecerte este clásico en su versión original. Base pomodoro con mozzarella di búfala, piña oro miel dulce y jamón York.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/especialcarnes.jpg" alt="Pizza Especial de Carnes" loading="lazy"></div>
+  <div class="body">
+    <h3>Especial de Carnes</h3>
+    
+    <p>Un clásico en Vesuvio para los amantes de las carnes maduradas. Base pomodoro, mozzarella di búfala, jamón ibérico, pepperoni, chorizo español, con un acabado de pecorino rallado y parmesano en escamas.</p>
+    
+  </div>
+</article>
+<article class="card">
+  <div class="photo"><img src="imgs/margarita.jpg" alt="Pizza Margarita" loading="lazy"></div>
+  <div class="body">
+    <h3>Margarita</h3>
+    <div class="badges"><span class="badge b-veg">Vegetariana</span></div>
+    <p>Simple pero perfecta, así es nuestra Margarita. Base pomodoro, mozzarella di búfala, albahaca y aceite de oliva extra virgen.</p>
+    
+  </div>
+</article>
+
+  <div class="section-head">
+    <div class="eyebrow">Para acompañar</div>
+    <h2>Bebidas</h2>
+    <div class="hr"></div>
+  </div>
+  <div class="bebidas">
+    <div class="beb-group"><div class="beb-label">Agua</div><ul><li>Agua Manantial</li><li>Agua Manantial con gas</li></ul></div>
+<div class="beb-group"><div class="beb-label">Sodas</div><ul><li>Bretaña</li><li>Soda Hatsu</li></ul></div>
+<div class="beb-group"><div class="beb-label">Gaseosas</div><ul><li>Manzana Postobón</li><li>Coca-Cola</li><li>Coca-Cola Zero</li></ul></div>
+<div class="beb-group"><div class="beb-label">Cervezas</div><ul><li>Aguila</li><li>Aguila Light</li></ul></div>
+  </div>
+
+  <footer>
+    <div class="logo">Grados de Mel</div>
+    <div class="hr"></div>
+    Selecciona una pizza por pareja<br>y una bebida por persona
+  </footer>
+</div>
+
+</body>
+</html>
